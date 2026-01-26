@@ -14,4 +14,4 @@ Este prototipo sirve como referencia para:
 ## Enlace al prototipo (Figma)
 
 📌 Prototipo en Figma:  
-https://www.figma.com/design/SXN93eSsaOsLSCGk2ocJVr/Gestion_Inventario?node-id=0-1&t=JuZew6uGpKhNlmu5-1
+https://www.figma.com/proto/SXN93eSsaOsLSCGk2ocJVr/Gestion_Inventario?node-id=60-4&t=iUoVqmiETpAe5T7x-1&scaling=min-zoom&content-scaling=fixed&page-id=0%3A1&starting-point-node-id=60%3A4
