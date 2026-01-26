@@ -32,6 +32,41 @@ La arquitectura del sistema se compone de las siguientes capas:
 
 ---
 
+## Estructura de carpetas del proyecto
+
+La organización del proyecto SIGA está estructurada para separar configuración, recursos estáticos, lógica de negocio y vistas por módulo, facilitando el mantenimiento y la escalabilidad.
+
+```text
+Gestion-inventario/
+├─ Config/
+├─ public/
+├─ src/
+│  ├─ assets/
+│  │  ├─ css/
+│  │  ├─ img/
+│  │  └─ js/
+│  ├─ controllers/
+│  ├─ includes/
+│  ├─ models/
+│  └─ view/
+│     ├─ bodegas/
+│     ├─ evidencias/
+│     ├─ fichas/
+│     ├─ materiales/
+│     ├─ movimientos/
+│     ├─ programas/
+│     ├─ raes/
+│     ├─ reportes/
+│     ├─ solicitudes/
+│     ├─ usuarios/
+│     └─ landing.php
+├─ README.md
+├─ index.php
+└─ input.css
+```
+
+---
+
 ## Diagrama de Casos de Uso
 
 El diagrama de casos de uso describe las funcionalidades del sistema desde la perspectiva de los actores involucrados, como coordinador, instructor, encargado de inventario y pasante.
@@ -93,35 +128,3 @@ El flujo general incluye:
 La arquitectura definida garantiza que el **Sistema de Gestión de Inventario SIGA** sea robusto, organizado y alineado con los requerimientos funcionales y técnicos establecidos para el proyecto.
 
 ---
-
-## Estructura de carpetas del proyecto
-
-La organización del proyecto SIGA está estructurada para separar configuración, recursos estáticos, lógica de negocio y vistas por módulo, facilitando el mantenimiento y la escalabilidad.
-
-```text
-Gestion-inventario/
-├─ Config/
-├─ public/
-├─ src/
-│  ├─ assets/
-│  │  ├─ css/
-│  │  ├─ img/
-│  │  └─ js/
-│  ├─ controllers/
-│  ├─ includes/
-│  ├─ models/
-│  └─ view/
-│     ├─ bodegas/
-│     ├─ evidencias/
-│     ├─ fichas/
-│     ├─ materiales/
-│     ├─ movimientos/
-│     ├─ programas/
-│     ├─ raes/
-│     ├─ reportes/
-│     ├─ solicitudes/
-│     ├─ usuarios/
-│     └─ landing.php
-├─ README.md
-├─ index.php
-└─ input.css
