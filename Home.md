@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://raw.githubusercontent.com/Jhonatan1217/Gestion-inventario/main/docs/logo-siga.png" alt="SIGA - Gestión de Almacén" width="500">
+  <img src="https://raw.githubusercontent.com/Jhonatan1217/Gestion-inventario/solicitudes/docs/logo-siga.png" alt="SIGA - Gestión de Almacén" width="500">
 </p>
 
 ---
