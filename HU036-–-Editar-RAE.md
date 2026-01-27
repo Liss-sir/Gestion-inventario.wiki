@@ -16,4 +16,4 @@ objetivos formativos del programa.
 - Acceso restringido a usuarios autorizados.
 
 ## Mockup
-> Aquí se insertará la imagen de representación del prototipo correspondiente a esta historia de usuario.
+<img width="622" height="433" alt="Imagen36" src="https://github.com/user-attachments/assets/c765b67d-6fef-49e0-982d-517cbc496aca" />
