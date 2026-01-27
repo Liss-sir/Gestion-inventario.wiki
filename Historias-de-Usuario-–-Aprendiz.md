@@ -10,12 +10,12 @@ identificadores definidos en el documento original.
 
 | Código | Nombre |
 |------|--------|
-| HU113 | Consultar evidencias |
-| HU114 | Subir evidencias |
-| HU115 | Consultar solicitudes |
-| HU116 | Subir solicitudes |
-| HU117 | Consultar notificaciones |
-| HU118 | Consultar obras |
+| [[HU113 – Consultar evidencias]] | Consultar evidencias |
+| [[HU114 – Subir evidencias]] | Subir evidencias |
+| [[HU115 – Consultar solicitudes]] | Consultar solicitudes |
+| [[HU116 – Subir solicitudes]] | Subir solicitudes |
+| [[HU117 – Consultar notificaciones]] | Consultar notificaciones |
+| [[HU118 – Consultar obras]] | Consultar obras |
 
 ---
 
