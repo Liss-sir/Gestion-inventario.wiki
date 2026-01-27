@@ -16,4 +16,4 @@ aprendizaje (RAE) para consultar sus datos asociados y estado.
 - Acceso restringido a usuarios autorizados.
 
 ## Mockup
-> Aquí se insertará la imagen de representación del prototipo correspondiente a esta historia de usuario.
+<img width="350" height="259" alt="Imagen66" src="https://github.com/user-attachments/assets/55865dfb-0b80-4cb4-b326-1a3e8cef25f3" />
