@@ -16,4 +16,4 @@ el estado general del inventario y las actividades relevantes asociadas a mi rol
 - Acceso restringido según permisos.
 
 ## Mockup
-> Aquí se insertará la imagen de representación del prototipo correspondiente a esta historia de usuario.
+<img width="512" height="255" alt="Imagen107" src="https://github.com/user-attachments/assets/fa0f570f-aee1-4e56-91f4-e234b3c6864e" />
