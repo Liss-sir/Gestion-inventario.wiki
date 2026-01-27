@@ -16,4 +16,4 @@ el registro y seguimiento de las mismas dentro del sistema.
 - Acceso restringido a evidencias propias.
 
 ## Mockup
-> Aquí se insertará la imagen de representación del prototipo correspondiente a esta historia de usuario.
+<img width="361" height="438" alt="Imagen113" src="https://github.com/user-attachments/assets/5a17e2ed-ea37-400e-9ebb-82965aa6e3e8" />
