@@ -16,4 +16,4 @@ su uso dentro del sistema.
 - Acceso restringido a usuarios autorizados.
 
 ## Mockup
-> Aquí se insertará la imagen de representación del prototipo correspondiente a esta historia de usuario.
+<img width="349" height="107" alt="Imagen92" src="https://github.com/user-attachments/assets/19dc8eeb-aab4-4d7b-b070-97e838b8a65f" />
