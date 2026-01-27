@@ -16,4 +16,4 @@ actividades de formación realizadas.
 - Acceso restringido según permisos del rol.
 
 ## Mockup
-> Aquí se insertará la imagen de representación del prototipo correspondiente a esta historia de usuario.
+<img width="510" height="253" alt="Imagen112" src="https://github.com/user-attachments/assets/35ce70a4-b71e-4a6a-bc1f-44d7b7617e9f" />
