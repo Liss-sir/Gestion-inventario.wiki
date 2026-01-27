@@ -16,4 +16,4 @@ mantener actualizados sus datos dentro del inventario.
 - Solo usuarios autorizados pueden realizar esta acción.
 
 ## Mockup
-> Aquí se insertará la imagen de representación del prototipo correspondiente a esta historia de usuario.
+<img width="622" height="357" alt="Imagen30" src="https://github.com/user-attachments/assets/57e042dd-ebe4-4c59-8970-e5d91038c438" />
