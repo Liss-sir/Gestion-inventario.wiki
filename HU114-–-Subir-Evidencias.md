@@ -16,4 +16,4 @@ del proceso de formación.
 - Acceso restringido según permisos del rol.
 
 ## Mockup
-> Aquí se insertará la imagen de representación del prototipo correspondiente a esta historia de usuario.
+<img width="212" height="229" alt="Imagen114" src="https://github.com/user-attachments/assets/d0df8a79-a744-4180-bc43-d089cd56b194" />
