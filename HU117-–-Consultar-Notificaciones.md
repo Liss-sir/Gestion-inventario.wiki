@@ -16,4 +16,4 @@ sobre el estado de mis solicitudes y actividades.
 - Acceso restringido según permisos del rol.
 
 ## Mockup
-> Aquí se insertará la imagen de representación del prototipo correspondiente a esta historia de usuario.
+<img width="395" height="155" alt="Imagen117" src="https://github.com/user-attachments/assets/c6b580af-aa63-4be6-bb70-48be3bab655f" />
