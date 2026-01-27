@@ -16,4 +16,4 @@ para consultar entradas, salidas o devoluciones realizadas.
 - Acceso restringido a usuarios autorizados.
 
 ## Mockup
-> Aquí se insertará la imagen de representación del prototipo correspondiente a esta historia de usuario.
+<img width="332" height="203" alt="Imagen86" src="https://github.com/user-attachments/assets/9d882077-4c61-44dc-96d0-b4323cea3d75" />
