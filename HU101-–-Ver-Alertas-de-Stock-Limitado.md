@@ -16,4 +16,4 @@ encuentra próximo a agotarse.
 - Acceso restringido según permisos del rol.
 
 ## Mockup
-> Aquí se insertará la imagen de representación del prototipo correspondiente a esta historia de usuario.
+<img width="404" height="267" alt="Imagen101" src="https://github.com/user-attachments/assets/60b0be98-1c77-4a80-9dce-3bd3cda49661" />
