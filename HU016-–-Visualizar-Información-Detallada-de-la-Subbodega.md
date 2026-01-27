@@ -16,4 +16,4 @@ consultar los materiales asociados.
 - Acceso restringido a usuarios autorizados.
 
 ## Mockup
-> Aquí se insertará la imagen de representación del prototipo correspondiente a esta historia de usuario.
+<img width="427" height="398" alt="Imagen16" src="https://github.com/user-attachments/assets/6c026910-7c78-4aa7-801f-5d5cb247de38" />
