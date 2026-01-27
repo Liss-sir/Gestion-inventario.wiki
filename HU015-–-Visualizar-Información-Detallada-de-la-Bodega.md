@@ -16,4 +16,4 @@ su estado, ubicación y subbodegas asociadas.
 - Acceso restringido a usuarios autorizados.
 
 ## Mockup
-> Aquí se insertará la imagen de representación del prototipo correspondiente a esta historia de usuario.
+<img width="390" height="458" alt="Imagen15" src="https://github.com/user-attachments/assets/855eefcc-a6a3-4b53-a386-b1b3d3411e72" />
