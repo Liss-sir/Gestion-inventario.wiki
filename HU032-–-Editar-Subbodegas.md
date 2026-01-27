@@ -16,4 +16,4 @@ actualizados sus datos dentro del sistema.
 - Acceso restringido a usuarios autorizados.
 
 ## Mockup
-> Aquí se insertará la imagen de representación del prototipo correspondiente a esta historia de usuario.
+<img width="586" height="385" alt="Imagen32" src="https://github.com/user-attachments/assets/f6c7c072-defc-47bb-b330-a31dba511ab1" />
