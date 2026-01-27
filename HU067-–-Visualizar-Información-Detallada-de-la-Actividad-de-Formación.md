@@ -16,4 +16,4 @@ formación para consultar su estado y relaciones con fichas y programas.
 - Acceso restringido a usuarios autorizados.
 
 ## Mockup
-> Aquí se insertará la imagen de representación del prototipo correspondiente a esta historia de usuario.
+<img width="351" height="159" alt="Imagen67" src="https://github.com/user-attachments/assets/088ab4ca-bb3a-41a6-9ae8-422a333e3c0d" />
