@@ -16,4 +16,4 @@ actualizar su estructura y estado.
 - Acceso restringido a usuarios autorizados.
 
 ## Mockup
-> Aquí se insertará la imagen de representación del prototipo correspondiente a esta historia de usuario.
+<img width="236" height="202" alt="Imagen82" src="https://github.com/user-attachments/assets/5b010272-7cb2-4241-9b85-563d55df188e" />
