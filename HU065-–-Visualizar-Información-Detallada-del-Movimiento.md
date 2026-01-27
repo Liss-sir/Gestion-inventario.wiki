@@ -16,4 +16,4 @@ inventario para consultar entradas, salidas o devoluciones realizadas.
 - Acceso restringido a usuarios autorizados.
 
 ## Mockup
-> Aquí se insertará la imagen de representación del prototipo correspondiente a esta historia de usuario.
+<img width="185" height="257" alt="Imagen65" src="https://github.com/user-attachments/assets/393d4652-c37d-43c6-a927-5eea9a80f721" />
