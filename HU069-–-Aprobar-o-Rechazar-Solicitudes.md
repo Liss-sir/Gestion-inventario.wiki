@@ -16,4 +16,4 @@ control de entrega de insumos y equipos de formación.
 - Se registra la acción realizada.
 
 ## Mockup
-> Aquí se insertará la imagen de representación del prototipo correspondiente a esta historia de usuario.
+<img width="374" height="138" alt="Imagen69" src="https://github.com/user-attachments/assets/d1259247-c2a2-42fc-99de-c32f7d4ad8de" />
