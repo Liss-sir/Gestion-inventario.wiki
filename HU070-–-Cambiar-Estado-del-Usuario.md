@@ -16,4 +16,4 @@ acceso al sistema según indicaciones del coordinador.
 - Acceso restringido a usuarios autorizados.
 
 ## Mockup
-> Aquí se insertará la imagen de representación del prototipo correspondiente a esta historia de usuario.
+<img width="353" height="129" alt="Imagen70" src="https://github.com/user-attachments/assets/d7470232-1880-4d7f-86fa-23e64dd27216" />
