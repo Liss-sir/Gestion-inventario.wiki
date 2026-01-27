@@ -16,4 +16,4 @@ accesos y roles.
 - Acceso restringido a usuarios autorizados.
 
 ## Mockup
-> Aquí se insertará la imagen de representación del prototipo correspondiente a esta historia de usuario.
+<img width="273" height="296" alt="Imagen56" src="https://github.com/user-attachments/assets/fa0f9635-8a30-42e3-87c7-7698b5dd6c39" />
