@@ -16,4 +16,4 @@ estado general del inventario y las actividades recientes.
 - Acceso restringido según permisos.
 
 ## Mockup
-> Aquí se insertará la imagen de representación del prototipo correspondiente a esta historia de usuario.
+<img width="407" height="208" alt="Imagen97" src="https://github.com/user-attachments/assets/357db2ea-8f09-44ef-84d5-b6bbcb1426ca" />
