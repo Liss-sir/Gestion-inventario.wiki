@@ -16,4 +16,4 @@ dentro del sistema.
 - Acceso restringido según permisos del rol.
 
 ## Mockup
-> Aquí se insertará la imagen de representación del prototipo correspondiente a esta historia de usuario.
+<img width="404" height="237" alt="Imagen105" src="https://github.com/user-attachments/assets/7b8568ed-f727-4211-bdf0-de0a14c9791c" />
