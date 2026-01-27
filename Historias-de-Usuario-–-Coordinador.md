@@ -10,7 +10,7 @@ definidos en el documento original.
 
 | Código | Nombre |
 |------|--------|
-| [HU001](HU001---Crear-Materiales-de-Formación) | Crear Materiales de Formación |
+| [HU001](HU001-Crear-Materiales-de-Formación) | Crear Materiales de Formación |
 | [HU002](HU002---Crear-Bodegas) | Crear Bodegas |
 | [HU003](HU003---Crear-Subbodegas) | Crear Subbodegas |
 | [HU004](HU004---Crear-Fichas-de-Formación) | Crear Fichas de Formación |
