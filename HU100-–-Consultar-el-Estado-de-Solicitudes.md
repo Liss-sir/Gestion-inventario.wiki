@@ -16,4 +16,4 @@ aprobadas, rechazadas o están pendientes.
 - Acceso restringido a solicitudes propias.
 
 ## Mockup
-> Aquí se insertará la imagen de representación del prototipo correspondiente a esta historia de usuario.
+<img width="407" height="208" alt="Imagen100" src="https://github.com/user-attachments/assets/05523847-be31-4267-a947-b1e79ae644bf" />
