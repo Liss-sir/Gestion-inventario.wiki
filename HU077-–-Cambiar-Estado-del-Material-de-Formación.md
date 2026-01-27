@@ -16,4 +16,4 @@ disponibilidad dentro del inventario.
 - Acceso restringido a usuarios autorizados.
 
 ## Mockup
-> Aquí se insertará la imagen de representación del prototipo correspondiente a esta historia de usuario.
+<img width="342" height="113" alt="Imagen77" src="https://github.com/user-attachments/assets/90e031bf-0992-4378-bf82-e4fb44437a07" />
