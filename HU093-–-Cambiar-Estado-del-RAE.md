@@ -16,4 +16,4 @@ controlar su vigencia dentro del sistema.
 - Acceso restringido a usuarios autorizados.
 
 ## Mockup
-> Aquí se insertará la imagen de representación del prototipo correspondiente a esta historia de usuario.
+<img width="423" height="97" alt="Imagen93" src="https://github.com/user-attachments/assets/83ca8828-dd9b-447e-880a-416c3443c9b3" />
