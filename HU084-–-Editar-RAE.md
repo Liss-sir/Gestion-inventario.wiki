@@ -16,4 +16,4 @@ para mantener actualizados los objetivos formativos del programa.
 - Acceso restringido a usuarios autorizados.
 
 ## Mockup
-> Aquí se insertará la imagen de representación del prototipo correspondiente a esta historia de usuario.
+<img width="292" height="202" alt="Imagen84" src="https://github.com/user-attachments/assets/5033a576-84fc-488f-a252-8447f6955f79" />
