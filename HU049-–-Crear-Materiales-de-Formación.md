@@ -16,4 +16,4 @@ inventario y garantizar el registro adecuado de insumos y equipos.
 - Acceso restringido a usuarios autorizados.
 
 ## Mockup
-> Aquí se insertará la imagen de representación del prototipo correspondiente a esta historia de usuario.
+<img width="236" height="316" alt="Imagen49" src="https://github.com/user-attachments/assets/2416b36a-3199-4d0d-9378-b44cb1754912" />
