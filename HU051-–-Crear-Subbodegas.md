@@ -16,4 +16,4 @@ la organización del inventario.
 - Acceso restringido a usuarios autorizados.
 
 ## Mockup
-> Aquí se insertará la imagen de representación del prototipo correspondiente a esta historia de usuario.
+<img width="292" height="230" alt="Imagen51" src="https://github.com/user-attachments/assets/52fdd446-0df4-4101-974c-2f47e6a80383" />
