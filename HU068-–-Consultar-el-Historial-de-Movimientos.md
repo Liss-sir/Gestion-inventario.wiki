@@ -16,4 +16,4 @@ apoyar el seguimiento y control de los recursos.
 - Acceso restringido a usuarios autorizados.
 
 ## Mockup
-> Aquí se insertará la imagen de representación del prototipo correspondiente a esta historia de usuario.
+<img width="347" height="118" alt="Imagen68" src="https://github.com/user-attachments/assets/e2d1f3a2-4ac0-41b6-a7d8-a94ef7600d05" />
