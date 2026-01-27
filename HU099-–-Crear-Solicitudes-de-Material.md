@@ -16,4 +16,4 @@ formación y registrar la necesidad de insumos o equipos.
 - Acceso restringido según permisos del rol.
 
 ## Mockup
-> Aquí se insertará la imagen de representación del prototipo correspondiente a esta historia de usuario.
+<img width="407" height="222" alt="Imagen99" src="https://github.com/user-attachments/assets/47cc280c-118d-45a9-91ff-334d7e7d71b7" />
