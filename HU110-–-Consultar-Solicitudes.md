@@ -16,4 +16,4 @@ dentro del sistema.
 - Acceso restringido a solicitudes propias.
 
 ## Mockup
-> Aquí se insertará la imagen de representación del prototipo correspondiente a esta historia de usuario.
+<img width="605" height="316" alt="Imagen110" src="https://github.com/user-attachments/assets/15b9c30d-0137-4d0f-a1d5-e55e5896e1f2" />
