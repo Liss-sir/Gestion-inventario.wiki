@@ -16,4 +16,4 @@ no autorizadas en el inventario.
 - Se restringen acciones no autorizadas.
 
 ## Mockup
-> Aquí se insertará la imagen de representación del prototipo correspondiente a esta historia de usuario.
+<img width="509" height="268" alt="Imagen106" src="https://github.com/user-attachments/assets/273ea81a-d0a0-4d02-9f4a-c27c3ed72d02" />
