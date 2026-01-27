@@ -16,4 +16,4 @@ y ejecución de los procesos formativos.
 - Acceso restringido a usuarios autorizados.
 
 ## Mockup
-> Aquí se insertará la imagen de representación del prototipo correspondiente a esta historia de usuario.
+<img width="231" height="319" alt="Imagen54" src="https://github.com/user-attachments/assets/f998e483-24f7-4182-bb59-5d202ec9ef19" />
