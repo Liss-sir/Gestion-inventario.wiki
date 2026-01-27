@@ -10,12 +10,12 @@ identificadores definidos en el documento original.
 
 | Código | Nombre |
 |------|--------|
-| HU107 | Consultar la información detallada del Dashboard |
-| HU108 | Consultar todas las notificaciones agregadas en el sistema |
-| HU109 | Crear solicitudes |
-| HU110 | Consultar solicitudes |
-| HU111 | Subir evidencias |
-| HU112 | Consultar evidencias |
+| [[HU107 – Consultar la información detallada del Dashboard]] | Consultar la información detallada del Dashboard |
+| [[HU108 – Consultar todas las notificaciones agregadas en el sistema]] | Consultar todas las notificaciones agregadas en el sistema |
+| [[HU109 – Crear solicitudes]] | Crear solicitudes |
+| [[HU110 – Consultar solicitudes]] | Consultar solicitudes |
+| [[HU111 – Subir evidencias]] | Subir evidencias |
+| [[HU112 – Consultar evidencias]] | Consultar evidencias |
 
 ---
 
