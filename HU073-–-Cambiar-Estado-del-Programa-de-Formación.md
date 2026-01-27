@@ -16,4 +16,4 @@ o deshabilitarlo según su vigencia operativa.
 - Acceso restringido a usuarios autorizados.
 
 ## Mockup
-> Aquí se insertará la imagen de representación del prototipo correspondiente a esta historia de usuario.
+<img width="352" height="150" alt="Imagen73" src="https://github.com/user-attachments/assets/ba1138cd-c098-4ee0-92d0-853c2e09b97b" />
