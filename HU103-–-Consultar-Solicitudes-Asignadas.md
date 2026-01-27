@@ -16,4 +16,4 @@ seguimiento dentro del sistema.
 - Acceso restringido según permisos del rol.
 
 ## Mockup
-> Aquí se insertará la imagen de representación del prototipo correspondiente a esta historia de usuario.
+<img width="407" height="208" alt="Imagen103" src="https://github.com/user-attachments/assets/91be4234-3fc2-47c9-8753-3f1a0f39b474" />
