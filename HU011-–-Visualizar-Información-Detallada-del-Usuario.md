@@ -16,4 +16,4 @@ consultar sus datos, rol y estado dentro del sistema.
 - Solo usuarios autorizados pueden acceder a esta información.
 
 ## Mockup
-<img width="351" height="607" alt="Imagen11" src="https://github.com/user-attachments/assets/0c222d9c-2e30-49ce-95d2-5193a9039a97" />
+<img width="351" height="607" alt="Imagen11" src="https://github.com/user-attachments/assets/ad2671e1-3f29-455c-95a9-be033c28a5f5" />
