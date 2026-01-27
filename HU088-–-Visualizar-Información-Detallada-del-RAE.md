@@ -16,4 +16,4 @@ Como subcoordinador quiero visualizar la información detallada de un resultado 
 - Acceso restringido a usuarios autorizados.
 
 ## Mockup
-> Aquí se insertará la imagen de representación del prototipo correspondiente a esta historia de usuario.
+<img width="258" height="215" alt="Imagen88" src="https://github.com/user-attachments/assets/98e97bec-89ad-49d0-91b2-84b974545310" />
