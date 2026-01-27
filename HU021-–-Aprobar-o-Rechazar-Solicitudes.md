@@ -16,4 +16,4 @@ entrega de insumos y equipos.
 - Se registra la acción realizada.
 
 ## Mockup
-> Aquí se insertará la imagen de representación del prototipo correspondiente a esta historia de usuario.
+<img width="648" height="241" alt="Imagen21" src="https://github.com/user-attachments/assets/be868fe4-8a39-4b49-94f6-eb347c19ce79" />
