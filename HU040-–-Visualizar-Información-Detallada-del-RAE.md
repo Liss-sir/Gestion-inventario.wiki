@@ -16,4 +16,4 @@ Como coordinador quiero visualizar la información detallada de un resultado de 
 - Acceso restringido a usuarios autorizados.
 
 ## Mockup
-> Aquí se insertará la imagen de representación del prototipo correspondiente a esta historia de usuario.
+<img width="524" height="433" alt="Imagen40" src="https://github.com/user-attachments/assets/9b5aa9f2-619d-4ac9-96a3-2b6b63ba2d8c" />
