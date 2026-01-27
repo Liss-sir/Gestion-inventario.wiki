@@ -16,4 +16,4 @@ informado sobre movimientos y acciones relevantes.
 - Acceso restringido según permisos del rol.
 
 ## Mockup
-> Aquí se insertará la imagen de representación del prototipo correspondiente a esta historia de usuario.
+<img width="504" height="340" alt="Imagen104" src="https://github.com/user-attachments/assets/62f4289d-f668-40cf-8dcf-4511df1bcfca" />
