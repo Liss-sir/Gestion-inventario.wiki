@@ -16,4 +16,4 @@ del sistema de inventario.
 - Acceso restringido a usuarios autorizados.
 
 ## Mockup
-> Aquí se insertará la imagen de representación del prototipo correspondiente a esta historia de usuario.
+<img width="622" height="185" alt="Imagen24" src="https://github.com/user-attachments/assets/5267cac1-6d46-461d-825f-b1d1b28bd4bd" />
