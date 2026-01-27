@@ -16,4 +16,4 @@ entrega de insumos y equipos de formación.
 - Acceso restringido a usuarios autorizados.
 
 ## Mockup
-> Aquí se insertará la imagen de representación del prototipo correspondiente a esta historia de usuario.
+<img width="258" height="291" alt="Imagen57" src="https://github.com/user-attachments/assets/c371bf3e-41d6-443e-8ab8-8b6ccd8758a1" />
