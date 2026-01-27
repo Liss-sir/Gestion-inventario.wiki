@@ -16,4 +16,4 @@ mantener actualizados sus datos y relaciones.
 - Acceso restringido a usuarios autorizados.
 
 ## Mockup
-> Aquí se insertará la imagen de representación del prototipo correspondiente a esta historia de usuario.
+<img width="291" height="195" alt="Imagen83" src="https://github.com/user-attachments/assets/f8fdb2cb-2eec-4d1c-b3f2-4c155be10328" />
