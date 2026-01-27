@@ -16,4 +16,4 @@ para consultar sus datos asociados y estado.
 - Acceso restringido a usuarios autorizados.
 
 ## Mockup
-> Aquí se insertará la imagen de representación del prototipo correspondiente a esta historia de usuario.
+<img width="357" height="244" alt="Imagen61" src="https://github.com/user-attachments/assets/232f5105-999b-44f7-a904-8e378a94d74e" />
