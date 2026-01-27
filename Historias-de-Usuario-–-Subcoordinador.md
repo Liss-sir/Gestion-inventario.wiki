@@ -27,7 +27,7 @@ identificadores definidos en el documento original.
 | [[HU065 – Visualizar Información Detallada del Movimiento]] | Visualizar Información Detallada del Movimiento |
 | [[HU066 – Visualizar Información Detallada del RAE]] | Visualizar Información Detallada del RAE |
 | [[HU067 – Visualizar Información Detallada de la Actividad de Formación]] | Visualizar Información Detallada de la Actividad de Formación |
-| [HU068 – Consultar el Historial de Movimientos]] | Consultar el Historial de Movimientos |
+| [[HU068 – Consultar el Historial de Movimientos]] | Consultar el Historial de Movimientos |
 | [[HU069 – Aprobar o Rechazar Solicitudes]] | Aprobar o Rechazar Solicitudes |
 | [[HU070 – Cambiar Estado del Usuario]] | Cambiar Estado del Usuario |
 | [[HU071 – Cambiar Estado de la Bodega]] | Cambiar Estado de la Bodega |
