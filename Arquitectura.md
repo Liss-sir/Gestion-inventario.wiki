@@ -155,9 +155,16 @@ Flujos de Trabajo por Rol
 
 <img width="1184" height="910" alt="Diagrama Aprendiz" src="https://github.com/user-attachments/assets/d9ac4b75-c9bc-48e6-934b-05ac39fbd76b" />
 
+- Diagrama Sistema
+
+   Este diagrama representa el flujo del sistema, el cual muestra todas las acciones que este realiza.
+
+<img width="1505" height="1827" alt="Diagrama-12-diagramaGeneralProyectoInventario" src="https://github.com/user-attachments/assets/b71e6caf-3c9b-43d9-9488-745082a32758" />
+
+
 Consideración Final
 
-Los diagramas de flujo presentados representan, en conjunto, el flujo completo del Sistema de Gestión de Inventario SIGA, garantizando una comprensión clara del comportamiento del sistema según cada rol, y asegurando la correcta aplicación de los permisos y responsabilidades definidos.
+Los diagramas de flujo presentados representan, en conjunto, el flujo completo del Sistema de Gestión de Inventario SIGA, garantizando una comprensión clara del comportamiento del sistema según cada rol, del propio sistema y asegurando la correcta aplicación de los permisos y responsabilidades definidos.
 
 ---
 
