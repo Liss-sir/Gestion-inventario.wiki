@@ -1,4 +1,4 @@
-# HU118 – Consultar Obras
+# HU116 – Consultar Obras
 
 **Rol:** Aprendiz
 
