@@ -101,18 +101,63 @@ Este diagrama permite comprender cómo se organiza la información y cómo inter
 
 ---
 
-## Diagrama de Flujo
+## Flujos de Trabajo del Sistema
 
-El diagrama de flujo describe el comportamiento del sistema desde el inicio de sesión hasta la ejecución de las principales funcionalidades, teniendo en cuenta los diferentes roles de usuario.
+El Sistema de Gestión de Inventario SIGA presenta distintos comportamientos de acuerdo con el rol del usuario que accede a la plataforma.
+Debido a esta diferenciación de permisos y funcionalidades, el flujo de operación del sistema no se representa mediante un único diagrama de flujo general.
 
-El flujo general incluye:
-- Autenticación y validación de credenciales.
-- Asignación de permisos según el rol.
-- Acceso a menús específicos.
-- Ejecución de acciones como solicitudes, movimientos, evidencias y reportes.
-- Registro y auditoría de acciones del sistema.
+En su lugar, el funcionamiento completo del sistema se documenta a través de cinco diagramas de flujo, cada uno correspondiente a un rol específico.
+De manera conjunta, estos diagramas describen el flujo integral del sistema SIGA.
 
-<img width="639" height="696" alt="Diagrama de Flujo" src="https://github.com/user-attachments/assets/31d834d2-8656-4853-884c-390f809f87bd" />
+Flujos de Trabajo por Rol
+
+- Coordinador
+
+   Este diagrama representa el flujo de acciones del rol Coordinador, quien cuenta con permisos administrativos completos dentro del sistema.
+   Incluye la gestión de usuarios, bodegas, subbodegas, materiales, fichas, programas de formación, actividades, RAE, solicitudes, movimientos y reportes.
+
+   Historias de usuario asociadas: HU001 – HU048
+
+<img width="2344" height="924" alt="Diagrama Coordinador" src="https://github.com/user-attachments/assets/d35cdd27-1240-4b47-97cc-ad551271cc92" />
+
+- Subcoordinador
+
+   El flujo del Subcoordinador describe las acciones de apoyo y gestión administrativa del inventario.
+   Este rol comparte varias funcionalidades con el Coordinador, manteniendo control y trazabilidad sobre las operaciones realizadas en el sistema.
+
+   Historias de usuario asociadas: HU049 – HU096
+
+<img width="2140" height="987" alt="Diagrama Subcoordinador" src="https://github.com/user-attachments/assets/9f70a620-d3eb-4f6f-9aa7-3bc691012bcb" />
+
+- Pasante
+
+   Este diagrama corresponde al rol Pasante, el cual tiene un acceso controlado al sistema.
+   Sus acciones principales se enfocan en la consulta de información, creación y seguimiento de solicitudes, visualización de alertas y carga de evidencias.
+
+   Historias de usuario asociadas: HU097 – HU106
+
+<img width="678" height="1671" alt="Diagrama Pasante" src="https://github.com/user-attachments/assets/254f286d-6da4-49fc-bcff-6be8f2e3c985" />
+
+- Instructor
+
+   El flujo del Instructor describe las acciones relacionadas con la gestión de solicitudes de material, consulta de notificaciones del sistema y manejo de evidencias asociadas a las actividades de formación.
+
+   Historias de usuario asociadas: HU107 – HU112
+
+<img width="627" height="1778" alt="Diagrama Instructor" src="https://github.com/user-attachments/assets/608f8d14-4197-4915-b9e1-161f8371b825" />
+
+- Aprendiz
+
+   Este diagrama representa el flujo del rol Aprendiz, el cual cuenta con los permisos más restringidos dentro del sistema.
+   Permite la consulta de notificaciones, evidencias y obras, así como la carga de evidencias cuando corresponde.
+
+   Historias de usuario asociadas: HU113 – HU116
+
+<img width="1184" height="910" alt="Diagrama Aprendiz" src="https://github.com/user-attachments/assets/d9ac4b75-c9bc-48e6-934b-05ac39fbd76b" />
+
+Consideración Final
+
+Los diagramas de flujo presentados representan, en conjunto, el flujo completo del Sistema de Gestión de Inventario SIGA, garantizando una comprensión clara del comportamiento del sistema según cada rol, y asegurando la correcta aplicación de los permisos y responsabilidades definidos.
 
 ---
 
