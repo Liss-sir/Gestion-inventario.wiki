@@ -1,4 +1,4 @@
-# HU117 – Consultar Notificaciones
+# HU115 – Consultar Notificaciones
 
 **Rol:** Aprendiz
 
